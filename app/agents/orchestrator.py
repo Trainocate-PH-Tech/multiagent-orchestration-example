@@ -97,19 +97,4 @@ class OrchestratorAgent:
         # TODO: Implement agentic plan
 
     def _is_relevant(self, instruction: str) -> bool:
-
-        prompt = f"""
-        Determine if the following user input is related to financial portfolio or risk analysis.
-
-        Input:
-        "{instruction}"
-
-        Respond ONLY with:
-        YES or NO
-        """
-
-        response = self.llm.invoke(prompt).strip().upper()
-
-        print(f"[Orchestrator Relevance]: {response}")
-
-        return "YES" in response
+        pass
